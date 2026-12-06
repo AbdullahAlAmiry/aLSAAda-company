@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تسجيل الدخول | شركة السعادة</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a6fc2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="login">
+<div id="site-header"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="form-card" style="max-width:460px">
+      <h1 style="font-size:26px;text-align:center;margin-bottom:6px">حسابي</h1>
+      <p class="lead" style="text-align:center;font-size:16px;margin-bottom:18px">الحساب اختياري، ويساعدك على متابعة حجوزاتك.</p>
+      <div class="tabs"><button type="button" class="on" data-tab="login">تسجيل الدخول</button><button type="button" data-tab="signup">حساب جديد</button></div>
+      <div class="notice" id="authMsg" style="display:none"></div>
+
+      <form id="loginForm">
+        <div class="field"><label for="le">البريد الإلكتروني</label><input id="le" name="email" type="email" dir="ltr" required autocomplete="email"></div>
+        <div class="field"><label for="lp">كلمة المرور</label><input id="lp" name="password" type="password" dir="ltr" required autocomplete="current-password"></div>
+        <button class="btn btn-primary btn-block" type="submit">دخول</button>
+        <p class="hint" style="text-align:center;margin-top:10px"><a href="#" id="forgot">نسيت كلمة المرور؟</a></p>
+      </form>
+
+      <form id="signupForm" style="display:none">
+        <div class="field"><label for="sn">الاسم</label><input id="sn" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="sph">رقم الجوال</label><input id="sph" name="phone" type="tel" dir="ltr" placeholder="05XXXXXXXX" required autocomplete="tel"></div>
+        <div class="field"><label for="se">البريد الإلكتروني</label><input id="se" name="email" type="email" dir="ltr" required autocomplete="email"></div>
+        <div class="field"><label for="sp">كلمة المرور (6 أحرف على الأقل)</label><input id="sp" name="password" type="password" dir="ltr" minlength="6" required autocomplete="new-password"></div>
+        <button class="btn btn-primary btn-block" type="submit">إنشاء حساب</button>
+      </form>
+      <p class="hint" style="text-align:center;margin-top:16px">لا تريد حساباً؟ <a href="booking.html">احجز مباشرة</a></p>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

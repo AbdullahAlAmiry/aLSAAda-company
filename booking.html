@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>احجز تنظيف خزان في جدة – عرض سعر مجاني | شركة السعادة</title>
+<meta name="description" content="احجز خدمة تنظيف وتعقيم الخزانات في جدة واحصل على عرض سعر مجاني. بدون الحاجة لتسجيل حساب.">
+<meta name="theme-color" content="#0a6fc2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="booking">
+<div id="site-header"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h1>احجز / اطلب عرض سعر</h1><p class="lead">عبّئ البيانات وسنتواصل معك بعرض سعر مجاني. بدون حاجة لحساب.</p></div>
+    <div class="form-card">
+      <div class="notice warn" id="sbNotice" style="display:none">وضع التجربة: لم تُربط قاعدة البيانات بعد، لذلك سيصلك الطلب عبر واتساب عند الإرسال.</div>
+      <div class="notice info" id="loggedNote" style="display:none">أنت مسجّل الدخول، وسيظهر هذا الطلب في صفحة <a href="account.html">حسابي</a>.</div>
+      <div class="notice" id="bookingMsg" style="display:none"></div>
+
+      <form id="bookingForm" novalidate>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <div class="field"><label for="name">الاسم *</label><input id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="phone">رقم الجوال *</label><input id="phone" name="phone" type="tel" inputmode="tel" dir="ltr" placeholder="05XXXXXXXX" required autocomplete="tel"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="service">الخدمة *</label>
+            <select id="service" name="service" required>
+              <option>تنظيف الخزانات</option><option>التعقيم</option><option>العزل والطلاء</option>
+              <option>المعاينة والفحص</option><option>عقد صيانة دورية</option><option>أخرى</option>
+            </select></div>
+          <div class="field"><label for="tank_type">نوع الخزان *</label>
+            <select id="tank_type" name="tank_type" required>
+              <option>أرضي</option><option>علوي</option><option>أرضي وعلوي</option><option>لا أعرف</option>
+            </select></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="capacity">السعة التقريبية</label><input id="capacity" name="capacity" placeholder="مثال: 10 متر مكعب أو 5000 لتر"><div class="hint">إن لم تعرفها اتركها فارغة.</div></div>
+          <div class="field"><label for="district">الحي</label><input id="district" name="district" placeholder="مثال: الصفا"></div>
+        </div>
+        <div class="field"><label for="preferred_date">الموعد المفضل</label><input id="preferred_date" name="preferred_date" type="date"></div>
+        <div class="field"><label for="notes">ملاحظات</label><textarea id="notes" name="notes" placeholder="أي تفاصيل تساعدنا في تقدير السعر"></textarea></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">إرسال الطلب</button>
+        <a id="bookingFallback" class="btn btn-wa btn-block" style="display:none;margin-top:10px" target="_blank" rel="noopener">إرسال الطلب عبر واتساب بدلاً من ذلك</a>
+        <p class="hint" style="margin-top:10px">بإرسالك الطلب توافق على التواصل معك بخصوص الخدمة فقط.</p>
+      </form>
+
+      <div id="bookingDone" style="display:none;text-align:center">
+        <div style="font-size:54px">✅</div>
+        <h2>شكراً لك</h2>
+        <p class="lead" id="doneText"></p>
+        <a id="waAfter" class="btn btn-wa btn-lg" style="margin-top:16px" target="_blank" rel="noopener" data-track="whatsapp_click">أرسل التفاصيل عبر واتساب</a>
+        <p style="margin-top:14px"><a href="index.html">العودة للرئيسية</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
