@@ -35,6 +35,6 @@ window.SITE = {
   SNAP_PIXEL_ID: "",                // معرّف سناب بيكسل
 
   // Supabase (قاعدة البيانات والحسابات)
-  SUPABASE_URL: "",                 // https://xxxx.supabase.co
-  SUPABASE_ANON_KEY: ""             // المفتاح العام anon فقط، وليس service_role
+  SUPABASE_URL: "https://edtslqefijgszepgaqla.supabase.co",                 // https://xxxx.supabase.co
+  SUPABASE_ANON_KEY: "sb_publishable_ZLNbPO0aR1HGUoCe66Ixdg_Et6oAqen"             // المفتاح العام anon فقط، وليس service_role
 };
